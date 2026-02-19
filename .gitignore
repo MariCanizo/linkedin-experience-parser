@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test files and outputs
+*.html
+*.xlsx
+*.xls
+profile.html
+experience.xlsx
+test_*.html
+test_*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
